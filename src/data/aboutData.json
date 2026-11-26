@@ -1,0 +1,58 @@
+{
+  "_notice": "Company information and team details are editable placeholders until official company credentials are confirmed.",
+  "story": {
+    "title": "WE MAKE THE WORLD FEEL CLOSER.",
+    "subtitle": "Born from a passion for mindful, transformative exploration.",
+    "paragraphs": [
+      "Roamy Vibes was founded with a singular conviction: travel should be effortless, deeply personal, and profoundly inspiring. We believe the most transformative journeys unfold when intelligent curation meets genuine human empathy.",
+      "By blending cutting-edge travel intelligence with a dedicated team of veteran destination specialists, we design seamless journeys that take you beyond the guidebook into the genuine heartbeat of every culture."
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Mindful Curation",
+      "description": "Every hotel, train, and guide is handpicked for character, authentic local connection, and uncompromising comfort."
+    },
+    {
+      "title": "Transparent Integrity",
+      "description": "Clear pricing, no hidden markups, and upfront communication from initial inspiration to your safe return home."
+    },
+    {
+      "title": "24/7 Dedicated Care",
+      "description": "Our global concierge and destination planners stand by you around the clock across timezones."
+    },
+    {
+      "title": "Sustainable Stewardship",
+      "description": "We partner with local guides, family-owned lodges, and conservation initiatives that preserve our planet's heritage."
+    }
+  ],
+  "team": [
+    {
+      "name": "Aarav Sharma",
+      "role": "Founder & Head of Travel Curation",
+      "bio": "Over 14 years exploring 60+ countries, with a specialty in luxury expeditions across the Himalayas and Western Europe.",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+      "attribution": "Photo via Unsplash"
+    },
+    {
+      "name": "Elena Rostova",
+      "role": "Director of European Experiences",
+      "bio": "Former Swiss Alps guide and architectural historian, designing bespoke rail and wine journeys across Europe.",
+      "photo": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80",
+      "attribution": "Photo via Unsplash"
+    },
+    {
+      "name": "Kiran Varma",
+      "role": "Head of Operations & Guest Happiness",
+      "bio": "Specialist in high-touch logistics, VIP transfers, and 24/7 on-trip concierge assistance.",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "attribution": "Photo via Unsplash"
+    }
+  ],
+  "stats": [
+    { "label": "Countries Explored", "value": "50+", "note": "Editable placeholder stat" },
+    { "label": "Bespoke Itineraries", "value": "1,400+", "note": "Editable placeholder stat" },
+    { "label": "Guest Satisfaction", "value": "99.4%", "note": "Editable placeholder stat" },
+    { "label": "Local Specialists", "value": "80+", "note": "Editable placeholder stat" }
+  ]
+}

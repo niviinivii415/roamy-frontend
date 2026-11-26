@@ -1,0 +1,17 @@
+/* Cloud hero scoped styles */
+.cloudImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+  /* Ensure image stays on its own compositor layer */
+  will-change: transform;
+}
+
+/* Mobile override – never exceed viewport width */
+@media (max-width: 767px) {
+  .cloudImage {
+    max-width: 100%;
+    height: auto;
+  }
+}

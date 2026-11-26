@@ -1,0 +1,557 @@
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; }
+/* Prevent horizontal scrollbar from ScrollTrigger pin-spacers or oversized children */
+html { overflow-x: hidden; }
+body { overflow-x: hidden; }
+body { margin: 0; font-family: var(--font-body); background: var(--bg); color: var(--text); line-height: 1.5; }
+h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--text); margin: 0 0 .5rem; }
+a { color: var(--primary); text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { width: min(1180px, 92%); margin: 0 auto; }
+.section { padding: 48px 0; }
+.section.alt { background: var(--surface-alt); }
+.grid { display: grid; gap: 20px; }
+.grid.cols-3 { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.grid.cols-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.spread { justify-content: space-between; }
+.muted { color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+.card-body { padding: 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid transparent; font-weight: 600; cursor: pointer; font-family: inherit; font-size: 15px; }
+.btn.primary { background: var(--primary); color: var(--primary-contrast); }
+.btn.secondary { background: transparent; border-color: var(--primary); color: var(--primary); }
+.btn.coral { background: var(--coral); color: #fff; }
+.btn.ghost { background: transparent; color: var(--text); }
+.btn.danger { background: #c0392b; color: #fff; }
+.btn.sm { min-height: 34px; padding: 0 12px; font-size: 13px; }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+.field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 12px; }
+.field label { font-size: 13px; font-weight: 600; }
+.field input, .field select, .field textarea { min-height: 44px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+.field .error { color: #c0392b; font-size: 12px; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--surface-alt); color: var(--navy); }
+.badge.hot { background: #fde4df; color: #b3361f; } .badge.warm { background: #fff1cf; color: #8a5a00; } .badge.cold { background: #e0f0f3; color: #0b5d6a; }
+.alert { padding: 10px 14px; border-radius: 10px; background: #fde4df; color: #8a2a1a; margin-bottom: 12px; }
+.alert.success { background: #dff3e6; color: #1d6b3a; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); font-size: 14px; }
+th { background: var(--surface-alt); }
+.hero { background: linear-gradient(135deg, var(--navy), var(--teal)); color: #fff; padding: 64px 0; }
+.hero h1, .hero p { color: #fff; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 24px; }
+.tile { background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); border-radius: var(--radius); padding: 16px; color: #fff; cursor: pointer; font-weight: 600; text-align: center; }
+.tile:hover { background: rgba(255,255,255,.26); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); cursor: pointer; font-size: 14px; color: var(--text); }
+.chip.active { background: var(--primary); border-color: var(--primary); color: var(--primary-contrast); }
+.progress { height: 6px; background: var(--border); border-radius: 99px; overflow: hidden; margin-bottom: 16px; }
+.progress > div { height: 100%; background: var(--coral); transition: width .25s; }
+.header { position: sticky; top: 0; z-index: 20; background: var(--navy); color: #fff; }
+.header a { color: #fff; }
+.header nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.header .bar { display: flex; align-items: center; justify-content: space-between; min-height: 60px; gap: 12px; flex-wrap: wrap; }
+.brand { font-family: var(--font-heading); font-weight: 700; font-size: 20px; }
+.footer { background: var(--navy); color: #cfe3ea; padding: 32px 0; margin-top: 40px; }
+.footer a { color: #cfe3ea; }
+/* Floating Action Buttons — removed (replaced by TravelAssistant portal).
+   Old .fab, .fab.wa, .fab.chat, .chat-window, .chat-messages, .bubble classes
+   are no longer used. */
+.admin-shell { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; }
+.sidebar { background: var(--navy); color: #fff; padding: 20px 12px; }
+.sidebar a { display: block; padding: 10px 12px; border-radius: 8px; color: #cfe3ea; margin-bottom: 4px; }
+.sidebar a.active, .sidebar a:hover { background: rgba(255,255,255,.14); color: #fff; }
+.admin-main { padding: 24px; background: var(--surface-alt); }
+.stat { padding: 16px; }
+.stat strong { display: block; font-size: 28px; font-family: var(--font-heading); }
+@media (max-width: 800px) { .admin-shell { grid-template-columns: 1fr; } .sidebar { display: flex; overflow-x: auto; gap: 6px; } }
+
+/* ==========================================================================
+   ROAMY VIBES: Premium Worldwide Travel Design System (Section 2 & 3)
+   ========================================================================== */
+
+/* Typography Helpers */
+.font-display { font-family: var(--font-display); }
+.font-body { font-family: var(--font-body); }
+.tracking-wide { letter-spacing: 0.18em; }
+.tracking-widest { letter-spacing: 0.25em; }
+
+/* Interactive Focus States */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: 3px;
+}
+
+/* Floating UI Pill CTA Button (Section 2 & 4) */
+.btn-pill-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--white);
+  color: var(--navy);
+  padding: 8px 8px 8px 24px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.88rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid rgba(10, 26, 58, 0.08);
+  box-shadow: 0 4px 20px rgba(10, 26, 58, 0.12);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform var(--dur-fast) var(--ease-power3-out), box-shadow var(--dur-fast) var(--ease-power3-out), background-color var(--dur-fast) var(--ease-power3-out);
+}
+.btn-pill-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(10, 26, 58, 0.2);
+}
+.btn-pill-cta .btn-icon-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--dur-fast) var(--ease-power3-out), color var(--dur-fast) var(--ease-power3-out), transform var(--dur-fast) var(--ease-power3-out);
+}
+.btn-pill-cta:hover .btn-icon-circle {
+  background: var(--champagne-gold);
+  color: var(--navy);
+  transform: rotate(45deg);
+}
+
+/* Secondary & Navy Pill Button */
+.btn-pill-navy {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--navy);
+  color: var(--white);
+  padding: 10px 24px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform var(--dur-fast) var(--ease-power3-out), background var(--dur-fast) var(--ease-power3-out);
+}
+.btn-pill-navy:hover {
+  transform: translateY(-2px);
+  background: var(--royal-blue);
+  color: var(--white);
+}
+
+/* (Removed: .btn-circle-hamburger — replaced by GlassNavbar) */
+
+/* Hanging Skydiver — positioned near the top-right pill CTA.
+   z-index 35 > floating-hero-nav 30, so the rope passes in front of the pill. */
+.skydiver-anchor {
+  position: absolute;
+  top: 0;
+  right: clamp(20px, 3.5vw, 48px);
+  z-index: 35;
+  pointer-events: none;
+}
+.skydiver-line {
+  width: 1px;
+  height: 90px;
+  background: rgba(10, 26, 58, 0.35);
+  margin: 0 auto;
+  transform-origin: top center;
+  transition: height 0.2s linear;
+}
+.skydiver-figure {
+  width: 34px;
+  height: 48px;
+  margin-top: -2px;
+  transform-origin: top center;
+  animation: skydiver-sway 4s ease-in-out infinite alternate;
+}
+@keyframes skydiver-sway {
+  0% { transform: rotate(-8deg); }
+  100% { transform: rotate(8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skydiver-figure {
+    animation: none !important;
+    transform: none !important;
+  }
+  .btn-pill-cta:hover { transform: none !important; }
+  .btn-pill-cta:hover .btn-icon-circle { transform: none !important; }
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Thin Cream Outer Frame (Section 1 & 4) */
+.cream-frame {
+  border: 1px solid rgba(250, 246, 238, 0.45);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+/* (Removed: .fullscreen-menu-overlay — replaced by GlassNavbar mobile dropdown) */
+
+/* (Removed: .roamy-nav-header, .roamy-nav-container, .roamy-nav-links, .roamy-nav-link — replaced by GlassNavbar) */
+
+/* Accessible Screen Reader Only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ==========================================================================
+   GLASS NAVBAR — Floating centred glassmorphism navigation
+   ========================================================================== */
+
+:root {
+  /* Glass tuning variables — easy to adjust */
+  --glass-bg: rgba(255, 255, 255, 0.18);
+  --glass-bg-fallback: rgba(255, 255, 255, 0.85);
+  --glass-blur: blur(18px) saturate(160%);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.45);
+  --glass-shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  --glass-shadow-outer: 0 10px 30px rgba(10, 26, 58, 0.18);
+  --glass-radius: 28px;
+  --glass-link-color: #0A1A3A;
+  --glass-link-hover-glow: 0 0 8px rgba(31, 79, 216, 0.15);
+}
+
+/* Glass pill — shared base for the navbar pill, mobile button, and dropdown */
+.glass-nav-pill,
+.glass-nav-mobile-btn,
+.glass-mobile-dropdown {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow-inset), var(--glass-shadow-outer);
+  border-radius: var(--glass-radius);
+}
+
+/* Fallback for browsers without backdrop-filter */
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .glass-nav-pill,
+  .glass-nav-mobile-btn,
+  .glass-mobile-dropdown {
+    background: var(--glass-bg-fallback);
+  }
+}
+
+/* ── Desktop/Tablet link row ─────────────────────────────────────── */
+.glass-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+}
+
+/* Individual link */
+.glass-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 18px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: var(--glass-link-color);
+  text-decoration: none;
+  text-transform: none;
+  border-radius: 20px;
+  transition: opacity 0.2s ease-out, color 0.2s ease-out;
+}
+
+/* Underline grow from centre on hover */
+.glass-nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  width: 60%;
+  height: 1.5px;
+  background: var(--royal-blue);
+  border-radius: 1px;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  transition: transform 0.22s ease-out;
+}
+.glass-nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+.glass-nav-link:hover {
+  text-shadow: var(--glass-link-hover-glow);
+  color: var(--royal-blue);
+}
+
+/* Active page indicator — subtle filled glass pill */
+.glass-nav-link.active {
+  background: rgba(31, 79, 216, 0.1);
+  color: var(--royal-blue);
+  font-weight: 600;
+}
+.glass-nav-link.active::after {
+  transform: translateX(-50%) scaleX(1);
+  background: var(--royal-blue);
+}
+
+/* Focus ring */
+.glass-nav-link:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: 2px;
+}
+
+/* ── Mobile compact pill button (<768px) ─────────────────────────── */
+.glass-nav-mobile-btn {
+  display: none; /* hidden on desktop */
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: var(--glass-link-color);
+  cursor: pointer;
+  border: var(--glass-border);
+}
+.glass-nav-mobile-btn:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: 2px;
+}
+
+/* ── Mobile dropdown sheet ───────────────────────────────────────── */
+.glass-mobile-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  z-index: 10;
+}
+.glass-mobile-link {
+  display: flex;
+  align-items: center;
+  padding: 12px 18px;
+  min-height: 44px;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+  color: var(--glass-link-color);
+  text-decoration: none;
+  border-radius: 16px;
+  transition: background 0.15s ease-out, color 0.15s ease-out;
+}
+.glass-mobile-link:hover {
+  background: rgba(31, 79, 216, 0.08);
+  color: var(--royal-blue);
+}
+.glass-mobile-link.active {
+  background: rgba(31, 79, 216, 0.12);
+  color: var(--royal-blue);
+  font-weight: 600;
+}
+.glass-mobile-link:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: -2px;
+}
+
+/* ── Login button (right column) ──────────────────────────────────── */
+.glass-login-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 46px;
+  padding: 0 20px;
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow-inset), var(--glass-shadow-outer);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  cursor: pointer;
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+.glass-login-btn:hover {
+  transform: translateY(-1.5px);
+  box-shadow: var(--glass-shadow-inset), 0 12px 32px rgba(10, 26, 58, 0.22), 0 0 12px rgba(31, 79, 216, 0.12);
+}
+.glass-login-btn:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: 3px;
+}
+@supports not ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .glass-login-btn {
+    background: var(--glass-bg-fallback);
+  }
+}
+
+/* ── Responsive breakpoints ──────────────────────────────────────── */
+
+/* Tablet (768–1023): tighter padding, smaller text */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .glass-nav-link {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  .glass-nav-links {
+    gap: 4px;
+  }
+  .glass-login-btn {
+    height: 42px;
+    padding: 0 16px;
+    font-size: 0.82rem;
+    gap: 6px;
+  }
+}
+
+/* Mobile (<768): collapse to Menu pill */
+@media (max-width: 767px) {
+  .glass-nav-links {
+    display: none;
+  }
+  .glass-nav-mobile-btn {
+    display: inline-flex;
+  }
+  /* Icon-only login on mobile for tight fit */
+  .glass-login-label {
+    display: none;
+  }
+  .glass-login-btn {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+}
+
+/* prefers-reduced-motion: keep colour changes, remove movement */
+@media (prefers-reduced-motion: reduce) {
+  .glass-nav-link::after {
+    transition: none;
+  }
+  .glass-nav-link:hover::after {
+    transform: translateX(-50%) scaleX(1);
+  }
+  .glass-login-btn:hover {
+    transform: none;
+  }
+  .ta-circle-btn:hover {
+    transform: none !important;
+  }
+  .ta-typing-dot {
+    animation: none !important;
+  }
+}
+
+/* ── Travel Assistant (portal) ───────────────────────────────────── */
+
+/* Circular button hover */
+.ta-circle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--glass-shadow-inset), var(--glass-shadow-outer), 0 0 28px rgba(79, 168, 216, 0.28) !important;
+}
+.ta-circle-btn:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: 3px;
+}
+
+/* Mobile circle button */
+@media (max-width: 767px) {
+  .ta-circle-btn {
+    width: 56px !important;
+    height: 56px !important;
+  }
+  .ta-chat-window {
+    width: calc(100vw - 24px) !important;
+    right: -8px !important;
+    max-height: calc(100 * var(--dvh, 1vh) - 90px) !important;
+  }
+}
+
+/* Typing dots animation */
+.ta-typing-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(10, 26, 58, 0.35);
+  animation: ta-dot-bounce 1s ease-in-out infinite;
+}
+@keyframes ta-dot-bounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+  40% { transform: translateY(-5px); opacity: 1; }
+}
+
+/* Chat open/close animation */
+.ta-anim-enter {
+  animation: ta-slide-in 0.25s ease-out forwards;
+}
+.ta-anim-exit {
+  animation: ta-slide-out 0.22s ease-in forwards;
+}
+@keyframes ta-slide-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes ta-slide-out {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(10px) scale(0.96); }
+}
+
+/* Minimized bar hover */
+.ta-minimized-bar:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--glass-shadow-inset), 0 12px 32px rgba(10, 26, 58, 0.22) !important;
+}
+.ta-minimized-bar:focus-visible {
+  outline: 2px solid var(--royal-blue);
+  outline-offset: 3px;
+}
+
+/* prefers-reduced-transparency: more opaque fills */
+@media (prefers-reduced-transparency: reduce) {
+  .ta-circle-btn,
+  .ta-chat-window,
+  .ta-minimized-bar {
+    background: rgba(255, 255, 255, 0.92) !important;
+  }
+}
+
+/* Dynamic viewport height fallback */
+@supports (height: 1dvh) {
+  :root { --dvh: 1dvh; }
+}
+
+
+
+/* Ensure MapLibre raster tiles render sharply on high‑DPI screens */
+.maplibregl-canvas {
+  image-rendering: -moz-crisp-edges; /* Firefox */
+  image-rendering: pixelated;       /* Chrome, Safari */
+}

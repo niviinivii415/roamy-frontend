@@ -1,0 +1,241 @@
+{
+  "_notice": "Sample packages (editable sample content in samplePackages.json). No fake availability or fake booking confirmations.",
+  "categories": [
+    "All",
+    "Public Group Tours",
+    "Private Tours",
+    "Couples",
+    "Honeymoon",
+    "Solo",
+    "Family",
+    "Friends and Group",
+    "Adventure",
+    "Luxury",
+    "Domestic",
+    "International",
+    "Weekend Getaways"
+  ],
+  "packages": [
+    {
+      "id": "pkg-swiss-alps",
+      "slug": "swiss-alpine-grandeur",
+      "title": "Swiss Alpine Grandeur: Zurich, Interlaken & Zermatt",
+      "destination": "Switzerland",
+      "duration_days": 8,
+      "duration_nights": 7,
+      "categories": ["International", "Luxury", "Couples", "Private Tours"],
+      "price_from": 24500000,
+      "cover_image": "https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=1200&q=80",
+      "image_attribution": "Photo by Ricardo Gomez Angel on Unsplash",
+      "summary": "Traverse the peaks of the Bernese Oberland, ride the Glacier Express, and indulge in luxury chalets with the Matterhorn on the horizon.",
+      "itinerary": [
+        { "day": 1, "title": "Arrival in Zurich & Old Town Walk", "description": "Private transfer from Zurich Airport to boutique hotel. Evening lake promenade and Swiss fondue welcome dinner." },
+        { "day": 2, "title": "Scenic Train to Lucerne & Lake Cruise", "description": "Scenic rail to Lucerne. Steamboat cruise on Lake Lucerne followed by a cogwheel ascent to Mount Pilatus." },
+        { "day": 3, "title": "Interlaken & Lauterbrunnen Waterfalls", "description": "Travel into the Jungfrau region. Walk through the valley of 72 waterfalls and take the cable car to Murren." },
+        { "day": 4, "title": "Jungfraujoch – Top of Europe", "description": "High-altitude journey to Jungfraujoch at 3,454m. Explore the Ice Palace and Sphinx Observation Terrace." },
+        { "day": 5, "title": "Glacier Express to Zermatt", "description": "Board the world-famous Glacier Express panoramic rail to car-free Zermatt." },
+        { "day": 6, "title": "Gornergrat & Matterhorn Views", "description": "Ride the Gornergrat cogwheel train for front-row panoramas of the iconic Matterhorn." },
+        { "day": 7, "title": "Geneva Lake & Montreux Riviera", "description": "Scenic descent along Lake Geneva, visit Chillon Castle, and evening private wine tasting in Lavaux." },
+        { "day": 8, "title": "Departure from Geneva", "description": "Private airport transfer for your return flight." }
+      ],
+      "inclusions": [
+        "7 nights in 5-star Swiss boutique properties",
+        "1st Class Swiss Travel Pass for all scenic trains & boats",
+        "Jungfraujoch and Gornergrat mountain rail excursions",
+        "Daily gourmet alpine breakfast",
+        "Private arrival and departure limousine transfers"
+      ],
+      "exclusions": [
+        "International airfare and Schengen Visa fees",
+        "Lunches and non-specified dinners",
+        "Personal travel and medical insurance"
+      ],
+      "hotels": ["Baur au Lac (Zurich)", "Victoria-Jungfrau Grand Hotel (Interlaken)", "The Omnia (Zermatt)"],
+      "isPrivateTour": true,
+      "isGroupTour": false
+    },
+    {
+      "id": "pkg-kerala-backwaters",
+      "slug": "kerala-backwaters-misty-hills",
+      "title": "Kerala Enchantment: Munnar Tea Hills & Alleppey Houseboat",
+      "destination": "Kerala, India",
+      "duration_days": 6,
+      "duration_nights": 5,
+      "categories": ["Domestic", "Family", "Couples", "Honeymoon", "Private Tours"],
+      "price_from": 5800000,
+      "cover_image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+      "image_attribution": "Photo by Abhiram P on Unsplash",
+      "summary": "Experience God's Own Country: tea plantation walks in misty Munnar, wildlife in Thekkady, and a private backwater houseboat cruise in Alleppey.",
+      "itinerary": [
+        { "day": 1, "title": "Cochin Arrival & Drive to Munnar", "description": "Warm welcome at Cochin airport. Scenic drive through Cheeyappara waterfalls to Munnar." },
+        { "day": 2, "title": "Munnar Tea Estates & Eravikulam National Park", "description": "Visit the Nilgiri Tahr habitat in Eravikulam, Tata Tea Museum, and Mattupetty Dam." },
+        { "day": 3, "title": "Spice Plantations of Thekkady", "description": "Drive through the Western Ghats to Thekkady. Guided organic spice plantation tour and Kathakali performance." },
+        { "day": 4, "title": "Alleppey Houseboat Boarding", "description": "Check in to your private luxury Kettuvallam houseboat. Cruise through Vembanad Lake canals." },
+        { "day": 5, "title": "Marari Beach Coastal Relaxation", "description": "Disembark in Alleppey and transfer to an eco-resort on Marari beach. Sunset Ayurveda session." },
+        { "day": 6, "title": "Cochin Heritage & Departure", "description": "Visit Fort Kochi Chinese fishing nets and Jewish Synagogue before airport transfer." }
+      ],
+      "inclusions": [
+        "5 nights luxury accommodation (including 1 night private houseboat)",
+        "Dedicated private air-conditioned vehicle throughout",
+        "All meals on the houseboat prepared by private chef",
+        "Guided plantation and cultural performance tickets"
+      ],
+      "exclusions": [
+        "Airfare to/from Cochin",
+        "Personal expenses and optional ayurvedic treatments",
+        "GST applicable as per government regulations"
+      ],
+      "hotels": ["Fragrant Nature (Munnar)", "Spice Village (Thekkady)", "Private Luxury Houseboat (Alleppey)"],
+      "isPrivateTour": true,
+      "isGroupTour": false
+    },
+    {
+      "id": "pkg-japan-cherry-blossom",
+      "slug": "japan-golden-route-group-tour",
+      "title": "Japan Golden Route: Tokyo, Kyoto, Mount Fuji & Osaka",
+      "destination": "Japan",
+      "duration_days": 9,
+      "duration_nights": 8,
+      "categories": ["International", "Public Group Tours", "Friends and Group", "Adventure"],
+      "price_from": 28500000,
+      "cover_image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80",
+      "image_attribution": "Photo by Su San Lee on Unsplash",
+      "summary": "Join a small group exploration through Tokyo's vibrant districts, Mount Fuji's 5th station, Kyoto's bamboo forests, and Osaka's street food haven.",
+      "itinerary": [
+        { "day": 1, "title": "Welcome to Tokyo", "description": "Arrive at Haneda/Narita. Group welcome briefing in Shinjuku." },
+        { "day": 2, "title": "Tokyo Modern & Ancient", "description": "Explore Asakusa Senso-ji temple, Shibuya Crossing, and Meiji Shrine." },
+        { "day": 3, "title": "Mount Fuji & Hakone Lake Ashi", "description": "Cruise on Lake Ashi, ride the Komagatake ropeway, and view Mount Fuji." },
+        { "day": 4, "title": "Shinkansen Bullet Train to Kyoto", "description": "High-speed rail journey at 300 km/h to historic Kyoto. Evening Gion district walk." },
+        { "day": 5, "title": "Fushimi Inari & Arashiyama Bamboo", "description": "Thousands of vermilion torii gates at Fushimi Inari and the serene Arashiyama grove." },
+        { "day": 6, "title": "Nara Deer Park & Todai-ji", "description": "Excursion to ancient Nara to meet the sacred deer and the Great Bronze Buddha." },
+        { "day": 7, "title": "Osaka Castle & Dotonbori Feast", "description": "Transfer to Osaka. Explore the historic castle and sample takoyaki in Dotonbori." },
+        { "day": 8, "title": "Hiroshima & Miyajima Island", "description": "Day trip to Hiroshima Peace Memorial and the floating torii of Itsukushima Shrine." },
+        { "day": 9, "title": "Sayonara Japan", "description": "Transfer to Kansai International Airport (KIX) for return flight." }
+      ],
+      "inclusions": [
+        "8 nights in 4-star centrally located hotels",
+        "7-day Japan Rail Pass (Ordinary Car)",
+        "Full-time English-speaking tour leader",
+        "Daily breakfast and 3 curated regional dinners"
+      ],
+      "exclusions": [
+        "International flights to Tokyo and from Osaka",
+        "Japan Tourist Visa fee",
+        "Optional entrance fees during leisure time"
+      ],
+      "departures": [
+        { "id": "dep-jp-1", "start_date": "2027-03-25", "departure_city": "Tokyo", "seats_left": 4 },
+        { "id": "dep-jp-2", "start_date": "2027-04-10", "departure_city": "Tokyo", "seats_left": 7 },
+        { "id": "dep-jp-3", "start_date": "2027-05-15", "departure_city": "Tokyo", "seats_left": 10 }
+      ],
+      "hotels": ["Keio Plaza Hotel (Tokyo)", "Kyoto Century Hotel (Kyoto)", "Swissotel Nankai (Osaka)"],
+      "isPrivateTour": false,
+      "isGroupTour": true
+    },
+    {
+      "id": "pkg-maldives-luxury",
+      "slug": "maldives-overwater-paradise",
+      "title": "Maldives Overwater Haven: Private Villa & Coral Reef Safari",
+      "destination": "Maldives",
+      "duration_days": 5,
+      "duration_nights": 4,
+      "categories": ["International", "Luxury", "Couples", "Honeymoon"],
+      "price_from": 31000000,
+      "cover_image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1200&q=80",
+      "image_attribution": "Photo by Colin Watts on Unsplash",
+      "summary": "Float over crystal turquoise waters in a private overwater pool villa with sunset dolphin cruises and underwater dining experiences.",
+      "itinerary": [
+        { "day": 1, "title": "Seaplane Transfer to Atoll Villa", "description": "Scenic seaplane flight from Malé. Check in to overwater pool villa with welcome champagne." },
+        { "day": 2, "title": "House Reef Snorkeling & Sunset Cruise", "description": "Guided exploration of vibrant house reef with marine biologists. Evening dolphin catamaran cruise." },
+        { "day": 3, "title": "Spa Sanctuary & Sandbank Picnic", "description": "Private couple's spa treatment followed by an afternoon castaway sandbank picnic." },
+        { "day": 4, "title": "Underwater Restaurant Dining", "description": "Submarine dining experience surrounded by manta rays and sea turtles." },
+        { "day": 5, "title": "Farewell Paradise", "description": "Seaplane return transfer to Velana International Airport." }
+      ],
+      "inclusions": [
+        "4 nights in Luxury Overwater Pool Villa",
+        "Return scenic seaplane transfers from Malé",
+        "All-inclusive gourmet dining & premium beverages",
+        "Complimentary non-motorized water sports & snorkel gear"
+      ],
+      "exclusions": [
+        "International airfare to Malé (MLE)",
+        "Motorized water sports and scuba diving certification",
+        "Personal boutique purchases"
+      ],
+      "hotels": ["Anantara Kihavah Maldives Villas (Baa Atoll)"],
+      "isPrivateTour": true,
+      "isGroupTour": false
+    },
+    {
+      "id": "pkg-bali-escape",
+      "slug": "bali-spiritual-sanctuary",
+      "title": "Bali Sanctuary: Ubud Rainforest & Uluwatu Cliffside",
+      "destination": "Bali, Indonesia",
+      "duration_days": 7,
+      "duration_nights": 6,
+      "categories": ["International", "Solo", "Couples", "Adventure", "Private Tours"],
+      "price_from": 9200000,
+      "cover_image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+      "image_attribution": "Photo by Oliver Sjöström on Unsplash",
+      "summary": "Immerse in Bali's emerald rice terraces, sacred water temples, sunrise volcano trek, and cliffside ocean sunsets.",
+      "itinerary": [
+        { "day": 1, "title": "Arrival in Denpasar & Transfer to Ubud", "description": "Airport pickup and transfer to jungle resort in Ubud. Balinese flower bath welcome." },
+        { "day": 2, "title": "Tegallalang Terraces & Tirta Empul", "description": "Sunrise walk through Tegallalang rice paddies and sacred cleansing at Tirta Empul holy spring." },
+        { "day": 3, "title": "Mount Batur Sunrise Hike", "description": "Early morning guided trek up Mount Batur volcano. Breakfast cooked by volcanic steam." },
+        { "day": 4, "title": "Transfer to Uluwatu & Beach Club", "description": "Scenic transfer to southern clifftops. Relax at a private beach cove." },
+        { "day": 5, "title": "Uluwatu Temple & Kecak Fire Dance", "description": "Perched 70 meters above the Indian Ocean, watch the dramatic sunset Kecak fire dance." },
+        { "day": 6, "title": "Nusa Penida Island Excursion", "description": "Fast boat to Nusa Penida to photograph Kelingking T-Rex cliff and snorkel with mantas." },
+        { "day": 7, "title": "Departure", "description": "Souvenir shopping in Seminyak before airport transfer." }
+      ],
+      "inclusions": [
+        "3 nights in Ubud Jungle Resort + 3 nights in Uluwatu Ocean View Villa",
+        "Private chauffeur-driven car for all days",
+        "Mount Batur trek with certified guide & gear",
+        "Speedboat tickets and tour of Nusa Penida"
+      ],
+      "exclusions": [
+        "International flights to Denpasar (DPS)",
+        "Indonesia Visa on Arrival fee",
+        "Personal tips and gratuities"
+      ],
+      "hotels": ["Kamandalu Ubud", "Alila Villas Uluwatu"],
+      "isPrivateTour": true,
+      "isGroupTour": false
+    },
+    {
+      "id": "pkg-kashmir-valley",
+      "slug": "kashmir-paradise-on-earth",
+      "title": "Kashmir Heavenly Valley: Srinagar, Gulmarg & Pahalgam",
+      "destination": "Kashmir, India",
+      "duration_days": 6,
+      "duration_nights": 5,
+      "categories": ["Domestic", "Family", "Couples", "Honeymoon", "Weekend Getaways"],
+      "price_from": 4900000,
+      "cover_image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=1200&q=80",
+      "image_attribution": "Photo by Aayush Srivastava on Unsplash",
+      "summary": "Sail on Dal Lake in a painted Shikara, ascend the Apharwat peak on the Gulmarg Gondola, and wander the saffron fields of Pahalgam.",
+      "itinerary": [
+        { "day": 1, "title": "Srinagar Arrival & Dal Lake Shikara", "description": "Transfer to heritage wooden houseboat on Nigeen Lake. Sunset Shikara ride." },
+        { "day": 2, "title": "Mughal Gardens & Old Srinagar", "description": "Visit Shalimar Bagh, Nishat Bagh, and the historic Jama Masjid in the old quarter." },
+        { "day": 3, "title": "Gulmarg Meadow of Flowers & Gondola", "description": "Drive to Gulmarg. Ride Phase 1 and Phase 2 Gondola up to 3,980m snow line." },
+        { "day": 4, "title": "Scenic Drive to Pahalgam", "description": "Journey past saffron fields of Pampore and pine-fringed Lidder River to Pahalgam." },
+        { "day": 5, "title": "Betaab & Aru Valley Exploration", "description": "Excursion to pristine Aru Valley and Betaab Valley. Evening Kashmiri Wazwan banquet." },
+        { "day": 6, "title": "Return to Srinagar & Departure", "description": "Transfer to Srinagar Airport with handcrafted Pashmina souvenirs." }
+      ],
+      "inclusions": [
+        "1 night luxury Dal Lake houseboat + 4 nights premier valley resorts",
+        "Phase 1 & 2 Gulmarg Gondola reserved tickets",
+        "Private 4x4 snow-ready vehicle throughout",
+        "Daily traditional breakfast and dinners"
+      ],
+      "exclusions": [
+        "Flights to Srinagar (SXR)",
+        "Pony rides in Pahalgam and Gulmarg",
+        "Camera fees at heritage monuments"
+      ],
+      "hotels": ["Mascot Luxury Houseboats (Srinagar)", "The Khyber Himalayan Resort (Gulmarg)", "Pine N Peak (Pahalgam)"],
+      "isPrivateTour": true,
+      "isGroupTour": false
+    }
+  ]
+}
